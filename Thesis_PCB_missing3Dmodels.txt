@@ -1,0 +1,10 @@
+### Missing 3D models - created on 2026-11-18 13:56
+### Printed by checking_3D_models plugin
+Board file: C:/kostas/Ece.Ntua/Διπλωματική/KiCAD/Thesis_PCB.kicad_pcb
+3D missing models written to:
+C:\kostas\Ece.Ntua\Διπλωματική\KiCAD\Thesis_PCB_missing3Dmodels.txt
+-------
+('B1', 'C:\\kostas\\Apps\\no ece\\KICAD\\share\\kicad\\3dmodels\\RF_Converter.3dshapes\\Balun_Johanson_1.6x0.8mm.step')
+-------
+NUM of 3D missing models:1
+checked extensions ['.stp', '.step', '.stpZ']
