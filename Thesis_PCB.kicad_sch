@@ -10871,7 +10871,7 @@
 		(dnp no)
 		(uuid "d901833f-3ad5-43ec-9f22-55f2f439cfb7")
 		(property "Reference" "U101"
-			(at 198.628 45.466 0)
+			(at 196.85 44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10882,7 +10882,7 @@
 			)
 		)
 		(property "Value" "LT5546"
-			(at 198.628 47.244 0)
+			(at 196.85 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

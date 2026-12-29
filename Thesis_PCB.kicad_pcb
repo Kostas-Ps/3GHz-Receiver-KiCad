@@ -18618,16 +18618,6 @@
 		(net "Net-(C206-Pad2)")
 		(uuid "2fd3b7c9-9abc-44a7-9a3b-3a33862e5851")
 	)
-	(gr_line
-		(start 204.65 152.8)
-		(end 204.65 141.8)
-		(stroke
-			(width 0.1)
-			(type dash)
-		)
-		(layer "F.SilkS")
-		(uuid "c5b8935f-e92d-4d8f-b2ac-0d3ea6aa28de")
-	)
 	(gr_rect
 		(start 183.8 121.1)
 		(end 247.8 153.1)
